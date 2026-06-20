@@ -1,0 +1,48 @@
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Raw VASP displacement calculations
+job-*/
+*/job-*/
+*/*/job-*/
+
+# Common large VASP runtime outputs
+WAVECAR
+CHGCAR
+CHG
+DOSCAR
+EIGENVAL
+IBZKPT
+OSZICAR
+OUTCAR
+PCDAT
+REPORT
+vasprun.xml
+XDATCAR
+*/WAVECAR
+*/CHGCAR
+*/CHG
+*/DOSCAR
+*/EIGENVAL
+*/IBZKPT
+*/OSZICAR
+*/OUTCAR
+*/PCDAT
+*/REPORT
+*/vasprun.xml
+*/XDATCAR
+
+# Logs and scheduler output
+*.log
+*.err
+*.out
+slurm-*.out
+
